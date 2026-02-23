@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "OpenReview Score Viewer",
+  "version": "1.2",
+  "description": "Summarize review scores inline on OpenReview forum pages.",
+  "permissions": [],
+  "host_permissions": [
+    "https://openreview.net/*",
+    "https://api2.openreview.net/*",
+    "https://api.openreview.net/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://openreview.net/*"],
+      "js": ["content.js"],
+      "css": ["panel.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {}
+}

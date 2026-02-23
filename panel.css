@@ -1,0 +1,19 @@
+/* panel.css — OpenReview Score Viewer */
+
+/* Make the score item visually distinct from the other (small) meta items */
+#orv-meta-item {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Clickable score chips */
+.orv-chip {
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 2px;
+}
+
+.orv-chip:hover {
+  opacity: 0.65;
+}
